@@ -1,0 +1,16 @@
+
+STUDENT MANAGEMENT MODULE
+
+Team Member: Deekshitha
+Role: Member 1
+
+Responsibilities:
+1. Student details storage.
+2. Student records organization.
+3. Student information documentation.
+4. Maintaining student CSV file structure.
+
+Git Contribution:
+- Created feature branch.
+- Added student management documentation.
+- Maintained separate commits.
